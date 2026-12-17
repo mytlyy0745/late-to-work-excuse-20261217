@@ -6,9 +6,9 @@
 
 Entry for the make.fun competition `u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf`.
 
-> Sorry I'm late: my alarm hit snooze on me, and honestly, I respected the boundary.
+> Sorry I'm late: my alarm snoozed me, and I respected its boundary.
 
-83 characters including the trailing newline (cap 140); 15 words.
+67 characters including the trailing newline (cap 140); 12 words.
 
 ## How to run
 
