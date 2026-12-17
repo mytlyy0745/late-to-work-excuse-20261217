@@ -6,9 +6,14 @@
 
 Entry for the make.fun competition `u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf`.
 
-> Sorry I'm late: my alarm snoozed me, and I respected its boundary.
+> Sorry I'm late: my alarm snoozed me, my coffee ghosted me, and my keys just entered witness protection.
 
-67 characters including the trailing newline (cap 140); 12 words.
+104 characters including the trailing newline (cap 140); 18 words.
+
+Revised from the original single-gag version ("my alarm snoozed me, and
+I respected its boundary") into a three-beat escalation — alarm, coffee,
+keys — ending on the most absurd image, with "just entered" making the
+keys' disappearance a fresh event from this morning.
 
 ## How to run
 
