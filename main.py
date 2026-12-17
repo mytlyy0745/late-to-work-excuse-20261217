@@ -1,6 +1,6 @@
 """Entry for make.fun: One Line: The Funniest Excuse for Being Late to Work."""
 
-ENTRY = "Sorry I'm late: my snooze button scheduled a meeting about punctuality, and it ran long."
+ENTRY = "Sorry I'm late: my alarm hit snooze on me, and honestly, I respected the boundary."
 CAP = 140
 
 
